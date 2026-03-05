@@ -1,0 +1,18 @@
+[
+{
+"id": "T001",
+"issue": "Printer offline",
+"priority": 3,
+"impact": 5,
+"sla_hours": 4,
+"age_hours": 1
+},
+{
+"id": "T002",
+"issue": "Network outage",
+"priority": 5,
+"impact": 9,
+"sla_hours": 2,
+"age_hours": 1.5
+}
+]
